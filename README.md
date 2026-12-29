@@ -41,7 +41,7 @@ With npm:
 npm i @iclubs-packages/design-system
 ```
 
-Next step you need implement the CoreProvider in your App.tsx:
+In the next step, you need to implement the CoreProvider in your App.tsx:
 
 ```
 export function App() {
@@ -65,7 +65,7 @@ export function App() {
 
 # Start Storybook
 
-To start our Storybook is just run the following command:
+To start our Storybook, just run the following command:
 
 ```
 yarn storybook
@@ -75,17 +75,17 @@ A node script will run and our design system documentation will be opened in you
 
 # New component creation
 
-We use [Plop.js](https://plopjs.com/) to padronize our component creation in the project.
+We use [Plop.js](https://plopjs.com/) to standardize our component creation in the project.
 
 
 
-To create a new component is just run the following command:
+To create a new component, just run the following command:
 
 ```
 yarn new:component
 ```
 
-That a node script with plop, again, will do all the job for you! 😉✨
+Then a node script with plop, again, will do all the job for you! 😉✨
 
 # Library build
 
@@ -149,7 +149,7 @@ After, you will run `yarn` to update the version of the library in the project.
 
 
 
-With that, you be able to test your change on the `src/TestingComponents.tsx` page.
+With that, you will be able to test your change on the `src/TestingComponents.tsx` page.
 
 
 
